@@ -1,0 +1,10 @@
+{
+    "endPointParameters":
+    {
+        "loginDone":"signin=true"
+    },
+    "endpoint":
+    {
+        "loginEndPoint":"https://bstackdemo.com/?signin=true"
+    }
+}
